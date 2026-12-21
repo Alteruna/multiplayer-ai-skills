@@ -1,0 +1,20 @@
+{
+  "name": "alteruna-multiplayer",
+  "description": "Skills for building multiplayer games with the Alteruna Multiplayer SDK.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Alteruna AB",
+    "url": "https://alteruna.com"
+  },
+  "homepage": "https://docs.v2.alteruna.com",
+  "repository": "https://github.com/Alteruna/multiplayer-ai-skills",
+  "license": "MIT",
+  "keywords": [
+    "alteruna",
+    "multiplayer",
+    "networking",
+    "unity",
+    "netcode"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}

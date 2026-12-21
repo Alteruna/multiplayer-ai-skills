@@ -1,0 +1,15 @@
+{
+  "name": "alteruna",
+  "description": "Claude Code plugins for building multiplayer games with the Alteruna Multiplayer SDK.",
+  "owner": {
+    "name": "Alteruna AB",
+    "url": "https://alteruna.com"
+  },
+  "plugins": [
+    {
+      "name": "alteruna-multiplayer",
+      "source": "./alteruna-multiplayer-plugin",
+      "description": "Skills for building multiplayer games with the Alteruna Multiplayer SDK."
+    }
+  ]
+}
