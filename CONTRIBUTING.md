@@ -75,3 +75,11 @@ Unity tasks:
 
 The icon (`.claude-plugin/icon.png`) becomes the plugin directory listing icon only the first time the plugin is
 submitted in the developer portal. Changing it later doesn't update the listing.
+
+## Making the repo public
+
+1. Make the GitHub repo public.
+2. In `au-trinity-lib`, rename `Alteruna.Doc/Guides/AIGuide.md.draft` to `AIGuide.md` so it is published in the SDK
+   docs, and add a link to it from the other guides.
+3. Add a short "Building with AI agents" section with the install commands to the Unity package README.
+4. Submit the plugin to the plugin directory. The icon is taken from the first submission only.
